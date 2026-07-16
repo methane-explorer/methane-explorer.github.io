@@ -55,7 +55,7 @@ export function Header({ lastSync, syncing, totalRepos }: HeaderProps) {
             )}
           </div>
           <a
-            href="https://github.com/methane-explorer/methane-explorer"
+            href="https://github.com/methane-explorer/methane-explorer.github.io"
             target="_blank"
             rel="noopener noreferrer"
             title="View source on GitHub"
