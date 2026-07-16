@@ -1,6 +1,6 @@
 # Methane Algorithm Explorer
 
-**Live portal: https://methane-explorer.github.io/methane-explorer/**
+**Live portal: https://methane-explorer.github.io/**
 
 Discover and compare open-source methane data processing algorithms - plume detection, concentration retrieval (XCH4), flux estimation, inversion modeling, sensor calibration/validation, and data fusion - across satellite (TROPOMI, GOSAT, MethaneSAT, EMIT, PRISMA), airborne (AVIRIS-NG/GAO), and ground-based platforms.
 
