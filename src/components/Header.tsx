@@ -60,9 +60,9 @@ export function Header({ lastSync, syncing, totalRepos }: HeaderProps) {
             rel="noopener noreferrer"
             title="View source on GitHub"
             className="flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-medium text-slate-500 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400 dark:hover:border-slate-600 dark:hover:text-white"
-          > */}
+          >
             <Github className="h-4 w-4" /> GitHub
-          </a>
+          </a> */}
         </div>
       </div>
     </header>
