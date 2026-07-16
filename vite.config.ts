@@ -3,8 +3,8 @@ import react from '@vitejs/plugin-react';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  // Serve under /methane-explorer/ on GitHub Pages; root path locally
-  base: process.env.GITHUB_ACTIONS ? '/methane-explorer/' : '/',
+  // Site is served from the root of methane-explorer.github.io
+  base: '/',
   plugins: [react()],
   server: {
     port: 3000,
